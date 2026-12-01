@@ -10,7 +10,7 @@ using the [GitLocalize project](https://gitlocalize.com/tensorflow/docs-l10n).
 *Notebooks are tested on a periodic basis (usually weekly or bi-weekly) so the
 following list may not reflect recent updates.*
 
-Updated: Tue, 24 Nov 2026 06:49:14 GMT<br/>
+Updated: Tue, 01 Dec 2026 11:34:20 GMT<br/>
 Last run: Tue, 12 Oct 2021 00:18:15 GMT
 
 Failures in <code>site/pt-br/</code>:
